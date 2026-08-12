@@ -1,0 +1,307 @@
+* {
+  box-sizing: border-box;
+}
+
+.order-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #3b2500 0%, #111 35%, #050505 100%);
+  color: white;
+  padding: 50px 20px;
+}
+
+.order-card {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  background: #171717;
+  border: 1px solid #5d4300;
+  border-radius: 24px;
+  padding: 35px;
+  box-shadow: 0 0 35px rgba(255, 193, 7, 0.15);
+}
+
+.order-header {
+  text-align: center;
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.order-header h1 {
+  color: #ffc107;
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.order-header p {
+  color: #aaa;
+  font-size: 18px;
+}
+
+.back-btn {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: transparent;
+  border: 1px solid #ffc107;
+  color: #ffc107;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #ffc107;
+  color: #000;
+}
+
+/* CART */
+
+.cart-section,
+.delivery-section {
+  margin-top: 25px;
+}
+
+.cart-section h2,
+.delivery-section h2 {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #222;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  margin: 0 0 6px;
+  color: #fff;
+}
+
+.cart-item-info p {
+  margin: 0 0 12px;
+  color: #aaa;
+}
+
+.quantity-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-box button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: #ffc107;
+  color: #000;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quantity-box span {
+  min-width: 25px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.cart-item-right {
+  text-align: right;
+}
+
+.cart-item-right strong {
+  display: block;
+  font-size: 20px;
+  color: #ffc107;
+  margin-bottom: 10px;
+}
+
+.remove-btn {
+  background: transparent;
+  color: #ff5c5c;
+  border: 1px solid #ff5c5c;
+  padding: 7px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #ff5c5c;
+  color: white;
+}
+
+/* DELIVERY */
+
+.delivery-section input,
+.delivery-section textarea {
+  width: 100%;
+  background: #222;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  outline: none;
+}
+
+.delivery-section input:focus,
+.delivery-section textarea:focus {
+  border-color: #ffc107;
+}
+
+.delivery-section textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* BILL */
+
+.final-bill {
+  background: #0e0e0e;
+  border: 1px solid #705300;
+  border-radius: 18px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.final-bill h2 {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #292929;
+}
+
+.bill-row span {
+  color: #ccc;
+}
+
+.bill-row strong {
+  color: white;
+}
+
+.bill-line {
+  border-top: 2px solid #ffc107;
+  margin: 15px 0;
+}
+
+.bill-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 25px;
+}
+
+.bill-total strong {
+  color: #ffc107;
+}
+
+/* PAYMENT */
+
+.payment-btn,
+.primary-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 17px;
+  border: none;
+  border-radius: 12px;
+  background: #ffc107;
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.payment-btn:hover,
+.primary-btn:hover {
+  background: #ffca28;
+  transform: translateY(-1px);
+}
+
+/* EMPTY */
+
+.empty-order {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.order-logo {
+  font-size: 70px;
+}
+
+.empty-order h1 {
+  color: #ffc107;
+}
+
+.empty-order p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.empty-order .primary-btn {
+  max-width: 250px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .order-page {
+    padding: 20px 10px;
+  }
+
+  .order-card {
+    padding: 20px;
+  }
+
+  .order-header h1 {
+    font-size: 28px;
+    margin-top: 55px;
+  }
+
+  .back-btn {
+    position: static;
+    margin-bottom: 15px;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+  }
+
+  .cart-item img {
+    width: 80px;
+    height: 70px;
+  }
+
+  .cart-item-right {
+    width: 100%;
+    text-align: left;
+  }
+
+  .bill-total {
+    font-size: 20px;
+  }
+}
