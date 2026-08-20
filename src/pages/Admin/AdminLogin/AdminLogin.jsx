@@ -35,7 +35,7 @@ function AdminLogin() {
         {/* Logo */}
         <div className="admin-logo">
           <img
-            src="/public/logo.png"
+            src="/logo.png"
             alt="Musafir Cafe"
           />
         </div>
