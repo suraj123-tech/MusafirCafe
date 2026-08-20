@@ -1,0 +1,361 @@
+/* =========================================================
+   MUSAFIR CAFE - BOOKING PAGE
+   ========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   BOOKING PAGE
+   ========================================================= */
+
+.booking-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.78),
+      rgba(0, 0, 0, 0.78)
+    ),
+    url("/images/cafe2.png");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  padding: 110px 40px 40px;
+
+  color: #ffffff;
+}
+
+/* =========================================================
+   BOOKING CARD
+   ========================================================= */
+
+.booking-card {
+  width: 700px;
+  max-width: 100%;
+
+  background: rgba(17, 17, 17, 0.96);
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(255, 193, 7, 0.18);
+
+  box-shadow:
+    0 0 25px rgba(255, 193, 7, 0.25),
+    0 20px 50px rgba(0, 0, 0, 0.5);
+
+  backdrop-filter: blur(5px);
+}
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.booking-card h1 {
+  text-align: center;
+
+  color: #ffc107;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.booking-card p {
+  text-align: center;
+
+  color: #dddddd;
+
+  font-size: 16px;
+
+  margin-bottom: 30px;
+}
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.booking-card form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* =========================================================
+   INPUT + TEXTAREA
+   ========================================================= */
+
+.booking-card input,
+.booking-card textarea {
+  width: 100%;
+
+  padding: 15px 16px;
+
+  border: 1px solid transparent;
+
+  border-radius: 10px;
+
+  background: #222222;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-family: inherit;
+
+  transition:
+    border 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.booking-card input::placeholder,
+.booking-card textarea::placeholder {
+  color: #999999;
+}
+
+/* =========================================================
+   INPUT FOCUS
+   ========================================================= */
+
+.booking-card input:focus,
+.booking-card textarea:focus {
+  outline: none;
+
+  border: 1px solid #ffc107;
+
+  background: #262626;
+
+  box-shadow:
+    0 0 0 2px rgba(255, 193, 7, 0.08);
+}
+
+/* =========================================================
+   DISABLED INPUT
+   ========================================================= */
+
+.booking-card input:disabled,
+.booking-card textarea:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   DATE + TIME ROW
+   ========================================================= */
+
+.row {
+  width: 100%;
+
+  display: flex;
+
+  gap: 15px;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.booking-card textarea {
+  min-height: 120px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+/* =========================================================
+   BOOK TABLE BUTTON
+   ========================================================= */
+
+.booking-card button {
+  width: 100%;
+
+  min-height: 54px;
+
+  padding: 15px 20px;
+
+  background: #ffc107;
+
+  color: #111111;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* =========================================================
+   BUTTON HOVER
+   ========================================================= */
+
+.booking-card button:hover:not(:disabled) {
+  background: #ffd84a;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(255, 193, 7, 0.25);
+}
+
+/* =========================================================
+   BUTTON ACTIVE
+   ========================================================= */
+
+.booking-card button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* =========================================================
+   BUTTON DISABLED
+   ========================================================= */
+
+.booking-card button:disabled {
+  background: #8d7210;
+
+  color: #222222;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+/* =========================================================
+   DATE / TIME ICON
+   ========================================================= */
+
+.booking-card input[type="date"],
+.booking-card input[type="time"] {
+  color-scheme: dark;
+}
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.booking-page::-webkit-scrollbar {
+  width: 8px;
+}
+
+.booking-page::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+
+.booking-page::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+
+  border-radius: 10px;
+}
+
+.booking-page::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .booking-page {
+    padding: 100px 20px 30px;
+
+    align-items: flex-start;
+  }
+
+  .booking-card {
+    width: 100%;
+
+    padding: 30px 24px;
+
+    border-radius: 16px;
+  }
+
+  .booking-card h1 {
+    font-size: 30px;
+  }
+
+  .row {
+    flex-direction: column;
+
+    gap: 18px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .booking-page {
+    padding: 90px 14px 25px;
+  }
+
+  .booking-card {
+    padding: 25px 18px;
+
+    border-radius: 14px;
+  }
+
+  .booking-card h1 {
+    font-size: 26px;
+  }
+
+  .booking-card p {
+    font-size: 14px;
+
+    margin-bottom: 24px;
+  }
+
+  .booking-card input,
+  .booking-card textarea {
+    padding: 14px;
+
+    font-size: 15px;
+  }
+
+  .booking-card button {
+    font-size: 16px;
+
+    min-height: 50px;
+  }
+}
