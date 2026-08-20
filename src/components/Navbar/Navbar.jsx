@@ -5,7 +5,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="logo">
-        <img src="/public/logo.png" alt="Musafir Cafe" />
+      <img src="/logo.png" alt="Musafir Cafe" />
         <h2>Musafir Cafe</h2>
       </div>
 
