@@ -1,5 +1,6 @@
 from pathlib import Path
 import logging
+import os
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -57,12 +58,20 @@ app = FastAPI(
 # CORS
 # =========================================================
 
+FRONTEND_URL = os.getenv("FRONTEND_URL", "")
+
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+if FRONTEND_URL:
+    allowed_origins.append(FRONTEND_URL.rstrip("/"))
+
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -108,11 +117,8 @@ def health():
 # =========================================================
 
 app.include_router(users_router)
-
 app.include_router(orders_router)
-
 app.include_router(booking_router)
-
 app.include_router(admin_router)
 
 
@@ -133,24 +139,15 @@ async def startup_event():
     )
 
     logger.info(
-        "API Docs: http://127.0.0.1:8000/docs"
+        "Frontend URL: %s",
+        FRONTEND_URL or "Not configured"
     )
 
-    logger.info(
-        "Users API: /api/users"
-    )
-
-    logger.info(
-        "Orders API: /api/orders"
-    )
-
-    logger.info(
-        "Bookings API: /api/bookings"
-    )
-
-    logger.info(
-        "Admin API: /api/admin"
-    )
+    logger.info("API Docs: /docs")
+    logger.info("Users API: /api/users")
+    logger.info("Orders API: /api/orders")
+    logger.info("Bookings API: /api/bookings")
+    logger.info("Admin API: /api/admin")
 
     logger.info("----------------------------------------")
 
