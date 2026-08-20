@@ -1,0 +1,416 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SIGNUP PAGE
+========================================= */
+
+.signup-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px 15px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.78),
+      rgba(0, 0, 0, 0.78)
+    ),
+    url("/images/cafe2.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* =========================================
+   SIGNUP CARD
+========================================= */
+
+.signup-card {
+  width: 450px;
+  max-width: 100%;
+
+  background: rgba(17, 17, 17, 0.97);
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 0 30px rgba(255, 193, 7, 0.35);
+
+  text-align: center;
+
+  border: 1px solid rgba(255, 193, 7, 0.15);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.signup-card h1 {
+  color: #ffc107;
+
+  margin-bottom: 8px;
+
+  font-size: 32px;
+
+  font-weight: 700;
+}
+
+.signup-card h2 {
+  color: white;
+
+  margin-bottom: 8px;
+
+  font-size: 24px;
+
+  font-weight: 600;
+}
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.signup-subtitle {
+  color: #aaa !important;
+
+  margin-top: 0 !important;
+  margin-bottom: 25px;
+
+  font-size: 14px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.signup-card form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+/* =========================================
+   LABEL
+========================================= */
+
+.signup-card label {
+  display: block;
+
+  text-align: left;
+
+  color: #ddd;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin-bottom: -8px;
+}
+
+/* =========================================
+   INPUT + SELECT
+========================================= */
+
+.signup-card input,
+.signup-card select {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  border: 1px solid #333;
+
+  border-radius: 8px;
+
+  background: #222;
+
+  color: white;
+
+  font-size: 16px;
+
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s,
+    background 0.3s;
+}
+
+/* Placeholder */
+
+.signup-card input::placeholder {
+  color: #888;
+}
+
+/* Select */
+
+.signup-card select {
+  cursor: pointer;
+
+  appearance: auto;
+}
+
+/* Select option */
+
+.signup-card select option {
+  background: #222;
+
+  color: white;
+}
+
+/* Focus */
+
+.signup-card input:focus,
+.signup-card select:focus {
+  outline: none;
+
+  border-color: #ffc107;
+
+  background: #252525;
+
+  box-shadow:
+    0 0 8px rgba(255, 193, 7, 0.25);
+}
+
+/* =========================================
+   SECURITY QUESTION SECTION
+========================================= */
+
+.security-section {
+  width: 100%;
+
+  margin-top: 5px;
+
+  padding: 16px;
+
+  border-radius: 10px;
+
+  background: rgba(255, 193, 7, 0.04);
+
+  border: 1px solid rgba(255, 193, 7, 0.12);
+}
+
+.security-title {
+  color: #ffc107;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  text-align: left;
+
+  margin-bottom: 12px;
+}
+
+/* =========================================
+   SECURITY NOTE
+========================================= */
+
+.security-note {
+  color: #888;
+
+  font-size: 12px;
+
+  text-align: left;
+
+  line-height: 1.4;
+
+  margin-top: 8px;
+}
+
+/* =========================================
+   CREATE ACCOUNT BUTTON
+========================================= */
+
+.signup-card button {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  margin-top: 4px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #ffc107;
+
+  color: #000;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s,
+    transform 0.2s,
+    box-shadow 0.3s;
+}
+
+.signup-card button:hover {
+  background: #ffda4f;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 5px 15px rgba(255, 193, 7, 0.25);
+}
+
+.signup-card button:active {
+  transform: translateY(0);
+}
+
+/* =========================================
+   DISABLED BUTTON
+========================================= */
+
+.signup-card button:disabled {
+  background: #8a6a00;
+
+  color: #222;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+
+  opacity: 0.7;
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.signup-error {
+  width: 100%;
+
+  margin-bottom: 18px;
+
+  padding: 11px 12px;
+
+  border-radius: 7px;
+
+  background: rgba(220, 53, 69, 0.12);
+
+  border: 1px solid rgba(220, 53, 69, 0.5);
+
+  color: #ff6b6b;
+
+  font-size: 14px;
+
+  line-height: 1.4;
+}
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.signup-success {
+  width: 100%;
+
+  margin-bottom: 18px;
+
+  padding: 11px 12px;
+
+  border-radius: 7px;
+
+  background: rgba(40, 167, 69, 0.12);
+
+  border: 1px solid rgba(40, 167, 69, 0.5);
+
+  color: #5ee879;
+
+  font-size: 14px;
+
+  line-height: 1.4;
+}
+
+/* =========================================
+   LOGIN TEXT
+========================================= */
+
+.signup-card p {
+  margin-top: 20px;
+
+  color: #ddd;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+.signup-card a {
+  color: #ffc107;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: color 0.2s;
+}
+
+.signup-card a:hover {
+  color: #ffda4f;
+
+  text-decoration: underline;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+  .signup-page {
+    padding: 20px 12px;
+  }
+
+  .signup-card {
+    width: 100%;
+
+    padding: 30px 22px;
+
+    border-radius: 12px;
+  }
+
+  .signup-card h1 {
+    font-size: 28px;
+  }
+
+  .signup-card h2 {
+    font-size: 21px;
+  }
+
+  .signup-card input,
+  .signup-card select {
+    padding: 13px;
+
+    font-size: 15px;
+  }
+
+  .signup-card button {
+    padding: 13px;
+
+    font-size: 16px;
+  }
+
+  .security-section {
+    padding: 13px;
+  }
+}
